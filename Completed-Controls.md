@@ -1,28 +1,14 @@
-* ✓ View (see my comment)
-* ✓ Button
-* ✓ ListView
-* ✓ ScrollView
+* ✓ View (generic attributes support for all views)
+* ✓ CheckedTextView
+* ✓ GridView
 * ✓ ImageView
-* ✓ SurfaceView
+* ✓ ListView
 * ✓ TextView
-* ✓ ViewGroup (its XxxxxLayout subclasses probably need no special handling)
-* ✓ EditText
-* ✓ CalendarView
+* ✓ Button
 * ✓ CheckBox
 * ✓ CompoundButton
-* ✓ DatePicker
-* ✓ ViewPager
+* ✓ EditText (support a non-editing mode)
 * ✓ ImageButton
-* ✓ ProgressBar
 * ✓ RadioButton
-* ✓ RadioGroup
-* ✓ RatingBar
-* ✓ SearchView
-* ✓ SeekBar
 * ✓ Spinner
-* ✓ Switch
-* ✓ TabHost
-* ✓ TimePicker
 * ✓ ToggleButton
-* ✓ ViewAnimator
-* ✓ WebView
