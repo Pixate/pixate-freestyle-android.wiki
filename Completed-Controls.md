@@ -12,3 +12,4 @@
 * ✓ RadioButton
 * ✓ Spinner
 * ✓ ToggleButton
+* ✓ ActionBar
