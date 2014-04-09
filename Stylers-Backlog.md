@@ -5,5 +5,5 @@
 * TextShadow
 * Shape
 * Layout
-* Insert
+* Inset
 * Paint
