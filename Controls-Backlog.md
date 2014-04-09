@@ -1,17 +1,17 @@
 These are controls yet to do:
 
-* EditText
+* EditText - Editor styling
+* CalendarView
 * ScrollView
+* SearchView
+* SurfaceView
 * WebView
 * RadioGroup
 * ViewGroup
-* SurfaceView
-* CalendarView
 * DatePicker
 * ViewPager
 * ProgressBar
 * RatingBar
-* SearchView
 * SeekBar
 * Switch
 * TabHost
