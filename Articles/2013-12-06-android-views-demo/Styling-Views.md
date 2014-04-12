@@ -50,7 +50,7 @@ protected void onCreate(Bundle savedInstanceState) {
 
 ## Demo App
 
-In our [first demo](../2013-10-30-android-button-demo/), we chose to demonstrate styling the Button View via CSS.
+In our [[first demo|Styling a Button]] , we chose to demonstrate styling the Button View via CSS.
 In this demo, we'll show the improvements made to the basic Button styling, as well as additional support for other views.
 
 Our demo app displays the list of views supported by Pixate. Clicking on a list item will apply a sample CSS on the selected view.
