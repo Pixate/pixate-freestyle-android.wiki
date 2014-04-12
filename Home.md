@@ -1,7 +1,11 @@
-# Pixate Freestyle for Android
+## Introduction
 
-### [Completed Controls](https://github.com/Pixate/pixate-freestyle-android/wiki/Completed-Controls)
+Freestyle is a simple, powerful way to define a native app's look and feel, using CSS.
+It's 100% native, open source, and works with iOS and Android. Freestyle was created by [Pixate, Inc.](http://www.pixate.com) Read more about it at [freestyle.org](http://www.freestyle.org).
 
-### [Controls Backlog](https://github.com/Pixate/pixate-freestyle-android/wiki/Controls-Backlog)
+## How-To Articles
 
-### [Stylers Backlog](https://github.com/Pixate/pixate-freestyle-android/wiki/Stylers-Backlog)
+- [[Styling a Spinner]]
+- [[Styling Views]]
+- [[Styling a Button]]
+
