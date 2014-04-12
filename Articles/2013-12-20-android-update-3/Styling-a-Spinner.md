@@ -1,8 +1,8 @@
-Our [last Android update](/blog/2013-12-06-android-views-demo/) introduced the styling of several different Android views, including multiple button types (Button, CheckBox, RadioButton, etc.), the ListView and the GridView. Since then, we've continued to enable CSS styling for more Android views, and we'd like to present a few of them here in this update.
+Our [[Styling Views|last Android update]] introduced the styling of several different Android views, including multiple button types (Button, CheckBox, RadioButton, etc.), the ListView and the GridView. Since then, we've continued to enable CSS styling for more Android views, and we'd like to present a few of them here in this update.
 
 ## Setting up
 
-For this update we are using the same demo application as in our last update, so rather than rehashing the setup steps, we suggest you check out the "Setting Up" section from [last time](/blog/2013-12-06-android-views-demo/). However, be sure to grab the [PixateViewsDemo.zip](PixateViewsDemo.zip) of the demo app. And if you want to try out the Pixate library in your own app, be sure to download the [pixate.jar](pixate.jar).
+For this update we are using the same demo application as in our last update, so rather than rehashing the setup steps, we suggest you check out the "Setting Up" section from[[Styling Views|last time]] . However, be sure to grab the [PixateViewsDemo.zip](PixateViewsDemo.zip) of the demo app. And if you want to try out the Pixate library in your own app, be sure to download the [pixate.jar](pixate.jar).
 
 ## Demo App
 
